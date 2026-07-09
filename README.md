@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="media/banner.png" alt="Cods — Humanized Coding for VS Code" width="100%" />
+  <img src="media/banner.png" alt="Cods — Humanized Coding for VS Code" width="880" />
 </p>
 
 <p align="center">
