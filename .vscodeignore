@@ -1,0 +1,15 @@
+.vscode/**
+.vscode-test/**
+src/**
+.gitignore
+.github/**
+tsconfig.json
+**/*.map
+**/*.ts
+!out/**
+node_modules/**
+*.vsix
+media/**
+!media/banner.png
+CONTRIBUTING.md
+**/.DS_Store

@@ -1,0 +1,139 @@
+{
+  "name": "cods",
+  "displayName": "Cods — Humanized Coding for VS Code",
+  "description": "Type code into VS Code character-by-character like a real human. Natural pauses, typos & fixes, speed control. Perfect for demos, tutorials, YouTube & content creators.",
+  "version": "1.2.1",
+  "publisher": "CodexNexor",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0a0a0a",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CodexNexor/cods.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodexNexor/cods/issues"
+  },
+  "homepage": "https://github.com/CodexNexor/cods#readme",
+  "qna": "https://github.com/CodexNexor/cods/discussions",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Education",
+    "Visualization"
+  ],
+  "keywords": [
+    "humanized typing",
+    "auto type code",
+    "coding demo",
+    "typing simulation",
+    "youtube coding",
+    "content creator",
+    "tutorial",
+    "live coding",
+    "character by character",
+    "human typing",
+    "code animation",
+    "vscode typing",
+    "cods",
+    "demo mode",
+    "presentation",
+    "screencast",
+    "typo simulation"
+  ],
+  "activationEvents": [
+    "onCommand:cods.open",
+    "onCommand:cods.startFromClipboard",
+    "onCommand:cods.togglePause",
+    "onCommand:cods.pause",
+    "onCommand:cods.resume",
+    "onCommand:cods.stop"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "cods.open",
+        "title": "Open Panel",
+        "category": "Cods"
+      },
+      {
+        "command": "cods.startFromClipboard",
+        "title": "Type Clipboard into Active File",
+        "category": "Cods"
+      },
+      {
+        "command": "cods.togglePause",
+        "title": "Toggle Pause / Resume",
+        "category": "Cods"
+      },
+      {
+        "command": "cods.pause",
+        "title": "Pause Typing",
+        "category": "Cods"
+      },
+      {
+        "command": "cods.resume",
+        "title": "Resume Typing",
+        "category": "Cods"
+      },
+      {
+        "command": "cods.stop",
+        "title": "Stop Typing",
+        "category": "Cods"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "cods.open",
+        "key": "ctrl+shift+c",
+        "mac": "cmd+shift+c"
+      },
+      {
+        "command": "cods.togglePause",
+        "key": "ctrl+shift+alt+p",
+        "mac": "cmd+shift+alt+p"
+      },
+      {
+        "command": "cods.stop",
+        "key": "ctrl+shift+alt+x",
+        "mac": "cmd+shift+alt+x"
+      },
+      {
+        "command": "cods.startFromClipboard",
+        "key": "ctrl+shift+alt+c",
+        "mac": "cmd+shift+alt+c"
+      }
+    ],
+    "configuration": {
+      "title": "Cods",
+      "properties": {
+        "cods.defaultSpeed": {
+          "type": "number",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 10,
+          "description": "Default typing speed (1 = turtle, 10 = warp)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package --no-dependencies",
+    "lint": "tsc -p ./ --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.9.2",
+    "typescript": "^5.3.0"
+  }
+}
